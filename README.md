@@ -96,7 +96,7 @@ CLLG-Server-Codes/
 
 1. Open the subject folder you need.
 2. Pick topic-wise files or assignment folders.
-3. Run or study examples based on your syllabus/task.
+3. Run or study examples based on your task.
 4. Compare approaches and improve your own implementation.
 
 ---

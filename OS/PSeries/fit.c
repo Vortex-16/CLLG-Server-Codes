@@ -1,6 +1,4 @@
-
 #include <stdio.h>
-
 #define MAX 20
 
 void firstFit(int block[], int m, int process[], int n)
@@ -10,13 +8,12 @@ void firstFit(int block[], int m, int process[], int n)
     for (i = 0; i < m; i++)
         b[i] = block[i];
 
-    printf("\n--- First Fit ---\n");
+    printf("First Fit");
     printf("Process\tSize\tBlock\n");
 
     for (i = 0; i < n; i++)
     {
         int allocated = 0;
-
         for (j = 0; j < m; j++)
         {
             if (b[j] >= process[i])
@@ -39,17 +36,15 @@ void firstFit(int block[], int m, int process[], int n)
 void bestFit(int block[], int m, int process[], int n)
 {
     int b[MAX], i, j;
-
     for (i = 0; i < m; i++)
         b[i] = block[i];
 
-    printf("\n--- Best Fit ---\n");
+    printf("Best Fit");
     printf("Process\tSize\tBlock\n");
 
     for (i = 0; i < n; i++)
     {
         int best = -1;
-
         for (j = 0; j < m; j++)
         {
             if (b[j] >= process[i])
@@ -77,11 +72,10 @@ void bestFit(int block[], int m, int process[], int n)
 void worstFit(int block[], int m, int process[], int n)
 {
     int b[MAX], i, j;
-
     for (i = 0; i < m; i++)
         b[i] = block[i];
 
-    printf("\n--- Worst Fit ---\n");
+    printf("Worst Fit\nn");
     printf("Process\tSize\tBlock\n");
 
     for (i = 0; i < n; i++)
@@ -121,8 +115,6 @@ int main()
 
     printf("Memory Allocation Techniques\n");
 
-    firstFit(block, m, process, n);
-    bestFit(block, m, process, n);
     worstFit(block, m, process, n);
 
     return 0;
